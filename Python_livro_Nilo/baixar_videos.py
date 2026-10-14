@@ -32,5 +32,5 @@ def baixar_video(url):
 
 
 if __name__ == "__main__":
-    url = input("Digite a URL do vídeo do YouTube: ")
+    url = input("Digite a Url do vídeo do YouTube: ")
     baixar_video(url)        

@@ -39,3 +39,16 @@ def gen2():
 
 for i in gen2():
     print(i)    
+
+
+
+def dividir(dividendo, divisor)-> float:
+    try:
+        yield dividendo / divisor
+    except ZeroDivisionError:
+        yield "Divisão não pode ser por zero"   
+    except Exception as e:
+        yield  f"Erro: {e}"     
+
+
+print(list(dividir(10,0)))
