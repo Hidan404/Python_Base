@@ -4,6 +4,8 @@ from logging import basicConfig, INFO, info
 
 def listar_diretorios(caminho):
     path_diretorio = Path(caminho)
+    if not path_diretorio.exists():
+        raise FileNotFoundError(f"Caminho {caminho} não existe")
     
     for i in path_diretorio.iterdir():
         if i.is_dir():
@@ -88,4 +90,8 @@ def ler_csv(caminho):
 
 
 caminho_csv = Path(__file__).parent.resolve() / "dados.csv"
-ler_csv(caminho_csv)        
+#ler_csv(caminho_csv)        
+
+import sys
+
+print(*sys.path, sep="\n"),

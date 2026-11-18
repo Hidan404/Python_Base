@@ -52,3 +52,12 @@ def dividir(dividendo, divisor)-> float:
 
 
 print(list(dividir(10,0)))
+
+
+def multiplicar(n1, n2):
+    try:
+        yield n1 * 2
+    except Exception as e:
+        yield f"Erro: {e}"    
+
+print(list(multiplicar(2, 8)))
