@@ -1,5 +1,8 @@
 import random
 from pathlib import Path
+import logging
+
+logging.basicConfig(level=logging.INFO)
 
 def caminho_arquivo():
     caminho = Path(__file__).parent / "palavras.txt"
@@ -18,10 +21,10 @@ def criar_arquivo_palavras():
                     if not palavra.isalpha():
                         raise ValueError("A palavra deve conter apenas letras.")
                     arquivo.write(palavra + "\n")
-            print("Arquivo 'palavras.txt' criado com sucesso!")
+            logging.info("Arquivo 'palavras.txt' criado com sucesso!")
             break
         except ValueError as e:
-            print(e)
+            logging.error(e)
             continue
 
 
@@ -41,7 +44,7 @@ def ler_arquivo_palvars():
                     palavras.append(palavra)
             return palavras
     except FileNotFoundError:
-        print("Arquivo 'palavras.txt' não encontrado.")
+        logging.error("Arquivo 'palavras.txt' não encontrado.")
         return []
 
 def palavra_secreta() -> str:
@@ -94,7 +97,7 @@ def inicio():
                 for i in range(len(palavra)):
                     if chute == palavra[i]:
                         sombra[i] = chute
-                print(f"Parabéns! A letra '{chute}' está na palavra.")
+                print(f"{logging.info(f'Parabéns! A letra "{chute}" está na palavra.')}")
             else:
                 erros += 1
                 print(f"Ops! A letra '{chute}' não está na palavra.")
@@ -105,4 +108,5 @@ def inicio():
 
 
 inicio()
+
 

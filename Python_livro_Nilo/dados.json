@@ -1,12 +1,5 @@
-[
-    {
-        "nome": "roanld",
-        "email": "r@gmail.com",
-        "idade": 23
-    },
-    {
-        "nome": "sabrina",
-        "email": "s@gmail.com",
-        "idade": 23
-    }
-]
+{
+    "nome": "João",
+    "idade": 30,
+    "cidade": "São Paulo"
+}
