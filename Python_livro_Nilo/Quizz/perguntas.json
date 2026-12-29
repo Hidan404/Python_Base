@@ -1,0 +1,473 @@
+
+{
+  "perguntas": [
+    {
+      "id": 1,
+      "categoria": "ciência",
+      "pergunta": "Qual é o planeta mais próximo do Sol?",
+      "alternativas": {
+        "A": "Vênus",
+        "B": "Mercúrio",
+        "C": "Marte",
+        "D": "Terra"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Mercúrio é o planeta cuja órbita está mais próxima do Sol."
+    },
+    {
+      "id": 2,
+      "categoria": "ciência",
+      "pergunta": "Qual é o principal gás utilizado pelas plantas durante a fotossíntese?",
+      "alternativas": {
+        "A": "Oxigênio",
+        "B": "Nitrogênio",
+        "C": "Dióxido de carbono",
+        "D": "Hidrogênio"
+      },
+      "resposta_correta": "C",
+      "explicacao": "As plantas absorvem dióxido de carbono e utilizam água e luz para produzir matéria orgânica."
+    },
+    {
+      "id": 3,
+      "categoria": "ciência",
+      "pergunta": "Qual é a unidade básica da vida?",
+      "alternativas": {
+        "A": "Átomo",
+        "B": "Molécula",
+        "C": "Célula",
+        "D": "Tecido"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A célula é a menor unidade estrutural e funcional dos seres vivos."
+    },
+    {
+      "id": 4,
+      "categoria": "ciência",
+      "pergunta": "Qual órgão do corpo humano é responsável por bombear o sangue?",
+      "alternativas": {
+        "A": "Pulmão",
+        "B": "Coração",
+        "C": "Fígado",
+        "D": "Rim"
+      },
+      "resposta_correta": "B",
+      "explicacao": "O coração bombeia o sangue através do sistema circulatório."
+    },
+    {
+      "id": 5,
+      "categoria": "ciência",
+      "pergunta": "Qual é a fórmula química da água?",
+      "alternativas": {
+        "A": "CO2",
+        "B": "O2",
+        "C": "H2O",
+        "D": "NaCl"
+      },
+      "resposta_correta": "C",
+      "explicacao": "Uma molécula de água é formada por dois átomos de hidrogênio e um de oxigênio."
+    },
+    {
+      "id": 6,
+      "categoria": "ciência",
+      "pergunta": "Qual é o nome da força que mantém os planetas em órbita ao redor do Sol?",
+      "alternativas": {
+        "A": "Atrito",
+        "B": "Magnetismo",
+        "C": "Gravidade",
+        "D": "Eletricidade"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A gravidade é a interação responsável pela atração entre corpos com massa."
+    },
+    {
+      "id": 7,
+      "categoria": "ciência",
+      "pergunta": "Qual cientista desenvolveu a teoria da relatividade?",
+      "alternativas": {
+        "A": "Isaac Newton",
+        "B": "Albert Einstein",
+        "C": "Galileu Galilei",
+        "D": "Nikola Tesla"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Albert Einstein desenvolveu as teorias da relatividade especial e geral."
+    },
+    {
+      "id": 8,
+      "categoria": "ciência",
+      "pergunta": "Qual é o maior planeta do Sistema Solar?",
+      "alternativas": {
+        "A": "Saturno",
+        "B": "Netuno",
+        "C": "Terra",
+        "D": "Júpiter"
+      },
+      "resposta_correta": "D",
+      "explicacao": "Júpiter é o maior planeta do Sistema Solar em diâmetro e massa."
+    },
+    {
+      "id": 9,
+      "categoria": "ciência",
+      "pergunta": "Qual parte da célula contém a maior parte do material genético nas células humanas?",
+      "alternativas": {
+        "A": "Membrana plasmática",
+        "B": "Núcleo",
+        "C": "Citoplasma",
+        "D": "Ribossomo"
+      },
+      "resposta_correta": "B",
+      "explicacao": "O núcleo abriga a maior parte do DNA das células humanas."
+    },
+    {
+      "id": 10,
+      "categoria": "ciência",
+      "pergunta": "Qual é a velocidade aproximada da luz no vácuo?",
+      "alternativas": {
+        "A": "30 mil km/s",
+        "B": "150 mil km/s",
+        "C": "300 mil km/s",
+        "D": "500 mil km/s"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A velocidade da luz no vácuo é aproximadamente 299.792 quilômetros por segundo."
+    },
+    {
+      "id": 11,
+      "categoria": "ciência",
+      "pergunta": "Qual escala é tradicionalmente utilizada para medir a acidez ou alcalinidade de uma solução?",
+      "alternativas": {
+        "A": "Escala Celsius",
+        "B": "Escala Richter",
+        "C": "Escala de pH",
+        "D": "Escala Kelvin"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A escala de pH indica a acidez ou alcalinidade de uma solução aquosa."
+    },
+    {
+      "id": 12,
+      "categoria": "ciência",
+      "pergunta": "Qual vitamina é produzida pelo organismo com a ajuda da exposição da pele à luz solar?",
+      "alternativas": {
+        "A": "Vitamina A",
+        "B": "Vitamina C",
+        "C": "Vitamina D",
+        "D": "Vitamina B12"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A radiação ultravioleta B auxilia a pele na produção de vitamina D3."
+    },
+    {
+      "id": 13,
+      "categoria": "história",
+      "pergunta": "Em que ano ocorreu a chegada dos portugueses ao território que hoje é o Brasil?",
+      "alternativas": {
+        "A": "1492",
+        "B": "1500",
+        "C": "1530",
+        "D": "1822"
+      },
+      "resposta_correta": "B",
+      "explicacao": "A expedição portuguesa comandada por Pedro Álvares Cabral chegou ao território em 1500."
+    },
+    {
+      "id": 14,
+      "categoria": "história",
+      "pergunta": "Em que ano foi proclamada a Independência do Brasil?",
+      "alternativas": {
+        "A": "1789",
+        "B": "1808",
+        "C": "1822",
+        "D": "1889"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A Independência do Brasil foi proclamada em 7 de setembro de 1822."
+    },
+    {
+      "id": 15,
+      "categoria": "história",
+      "pergunta": "Qual civilização antiga construiu as famosas pirâmides de Gizé?",
+      "alternativas": {
+        "A": "Romana",
+        "B": "Egípcia",
+        "C": "Grega",
+        "D": "Persa"
+      },
+      "resposta_correta": "B",
+      "explicacao": "As pirâmides de Gizé foram construídas no Antigo Egito."
+    },
+    {
+      "id": 16,
+      "categoria": "história",
+      "pergunta": "Quem foi o primeiro presidente do Brasil?",
+      "alternativas": {
+        "A": "Getúlio Vargas",
+        "B": "Dom Pedro II",
+        "C": "Deodoro da Fonseca",
+        "D": "Floriano Peixoto"
+      },
+      "resposta_correta": "C",
+      "explicacao": "Marechal Deodoro da Fonseca foi o primeiro presidente do Brasil, após a Proclamação da República."
+    },
+    {
+      "id": 17,
+      "categoria": "história",
+      "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+      "alternativas": {
+        "A": "1905",
+        "B": "1914",
+        "C": "1918",
+        "D": "1939"
+      },
+      "resposta_correta": "B",
+      "explicacao": "A Primeira Guerra Mundial começou em 1914 e terminou em 1918."
+    },
+    {
+      "id": 18,
+      "categoria": "história",
+      "pergunta": "Qual acontecimento marcou o início da Revolução Francesa?",
+      "alternativas": {
+        "A": "Queda do Muro de Berlim",
+        "B": "Tomada da Bastilha",
+        "C": "Assinatura da Magna Carta",
+        "D": "Batalha de Waterloo"
+      },
+      "resposta_correta": "B",
+      "explicacao": "A tomada da Bastilha ocorreu em 14 de julho de 1789 e tornou-se um símbolo da Revolução Francesa."
+    },
+    {
+      "id": 19,
+      "categoria": "história",
+      "pergunta": "Qual civilização desenvolveu a democracia direta na cidade de Atenas?",
+      "alternativas": {
+        "A": "Egípcia",
+        "B": "Romana",
+        "C": "Grega",
+        "D": "Mesopotâmica"
+      },
+      "resposta_correta": "C",
+      "explicacao": "Atenas, na Grécia Antiga, desenvolveu uma forma de democracia direta."
+    },
+    {
+      "id": 20,
+      "categoria": "história",
+      "pergunta": "Qual foi o principal objetivo das Grandes Navegações europeias?",
+      "alternativas": {
+        "A": "Encontrar rotas comerciais e expandir o comércio",
+        "B": "Construir ferrovias",
+        "C": "Explorar o espaço",
+        "D": "Acabar com todas as monarquias"
+      },
+      "resposta_correta": "A",
+      "explicacao": "As navegações buscavam novas rotas comerciais, riquezas e expansão territorial."
+    },
+    {
+      "id": 21,
+      "categoria": "história",
+      "pergunta": "Qual império tinha Constantinopla como capital?",
+      "alternativas": {
+        "A": "Império Bizantino",
+        "B": "Império Asteca",
+        "C": "Império Mongol",
+        "D": "Império Inca"
+      },
+      "resposta_correta": "A",
+      "explicacao": "Constantinopla foi a capital do Império Bizantino durante grande parte de sua existência."
+    },
+    {
+      "id": 22,
+      "categoria": "história",
+      "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+      "alternativas": {
+        "A": "1939",
+        "B": "1942",
+        "C": "1945",
+        "D": "1950"
+      },
+      "resposta_correta": "C",
+      "explicacao": "A Segunda Guerra Mundial terminou em 1945."
+    },
+    {
+      "id": 23,
+      "categoria": "história",
+      "pergunta": "Qual documento inglês de 1215 limitou os poderes do rei João?",
+      "alternativas": {
+        "A": "Declaração de Independência",
+        "B": "Magna Carta",
+        "C": "Código de Hamurabi",
+        "D": "Tratado de Versalhes"
+      },
+      "resposta_correta": "B",
+      "explicacao": "A Magna Carta estabeleceu limites ao poder do monarca inglês e influenciou o desenvolvimento do constitucionalismo."
+    },
+    {
+      "id": 24,
+      "categoria": "história",
+      "pergunta": "Qual movimento brasileiro lutou pelo fim da escravidão no século XIX?",
+      "alternativas": {
+        "A": "Abolicionismo",
+        "B": "Tenentismo",
+        "C": "Modernismo",
+        "D": "Integralismo"
+      },
+      "resposta_correta": "A",
+      "explicacao": "O movimento abolicionista reuniu pessoas e organizações que defendiam o fim da escravidão no Brasil."
+    },
+    {
+      "id": 25,
+      "categoria": "tecnologia",
+      "pergunta": "O que significa a sigla CPU?",
+      "alternativas": {
+        "A": "Central Processing Unit",
+        "B": "Computer Personal Utility",
+        "C": "Control Program Unit",
+        "D": "Central Personal User"
+      },
+      "resposta_correta": "A",
+      "explicacao": "CPU significa Unidade Central de Processamento, responsável por executar instruções."
+    },
+    {
+      "id": 26,
+      "categoria": "tecnologia",
+      "pergunta": "Qual linguagem é frequentemente utilizada para desenvolvimento de páginas web interativas no navegador?",
+      "alternativas": {
+        "A": "SQL",
+        "B": "JavaScript",
+        "C": "Bash",
+        "D": "C"
+      },
+      "resposta_correta": "B",
+      "explicacao": "JavaScript é amplamente utilizada para adicionar interatividade às páginas web."
+    },
+    {
+      "id": 27,
+      "categoria": "tecnologia",
+      "pergunta": "O que significa a sigla HTTP?",
+      "alternativas": {
+        "A": "HyperText Transfer Protocol",
+        "B": "High Technology Transfer Program",
+        "C": "HyperTool Text Process",
+        "D": "Host Transfer Terminal Protocol"
+      },
+      "resposta_correta": "A",
+      "explicacao": "HTTP é o protocolo utilizado na comunicação e transferência de recursos na web."
+    },
+    {
+      "id": 28,
+      "categoria": "tecnologia",
+      "pergunta": "Qual sistema operacional tem como mascote oficial um pinguim chamado Tux?",
+      "alternativas": {
+        "A": "Windows",
+        "B": "macOS",
+        "C": "Linux",
+        "D": "Android"
+      },
+      "resposta_correta": "C",
+      "explicacao": "Tux é o mascote associado ao kernel Linux."
+    },
+    {
+      "id": 29,
+      "categoria": "tecnologia",
+      "pergunta": "Para que serve o Git?",
+      "alternativas": {
+        "A": "Editar imagens",
+        "B": "Controlar versões de arquivos e código",
+        "C": "Criar bancos de dados",
+        "D": "Executar antivírus"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Git é um sistema distribuído de controle de versão."
+    },
+    {
+      "id": 30,
+      "categoria": "tecnologia",
+      "pergunta": "Qual tecnologia é utilizada para empacotar aplicações e suas dependências em containers?",
+      "alternativas": {
+        "A": "Docker",
+        "B": "Photoshop",
+        "C": "Excel",
+        "D": "Figma"
+      },
+      "resposta_correta": "A",
+      "explicacao": "Docker é uma plataforma utilizada para criar, distribuir e executar aplicações em containers."
+    },
+    {
+      "id": 31,
+      "categoria": "tecnologia",
+      "pergunta": "O que é um banco de dados relacional?",
+      "alternativas": {
+        "A": "Um sistema que armazena somente imagens",
+        "B": "Um sistema que organiza dados em tabelas relacionadas",
+        "C": "Um programa utilizado exclusivamente para desenhar",
+        "D": "Um dispositivo de armazenamento externo"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Bancos relacionais organizam dados em tabelas e estabelecem relações entre elas."
+    },
+    {
+      "id": 32,
+      "categoria": "tecnologia",
+      "pergunta": "Qual linguagem é conhecida por ser utilizada em análise de dados, automação e desenvolvimento backend?",
+      "alternativas": {
+        "A": "HTML",
+        "B": "CSS",
+        "C": "Python",
+        "D": "XML"
+      },
+      "resposta_correta": "C",
+      "explicacao": "Python é uma linguagem de programação versátil utilizada em diversas áreas."
+    },
+    {
+      "id": 33,
+      "categoria": "tecnologia",
+      "pergunta": "O que significa API?",
+      "alternativas": {
+        "A": "Application Programming Interface",
+        "B": "Advanced Program Internet",
+        "C": "Application Process Integration",
+        "D": "Automated Programming Internet"
+      },
+      "resposta_correta": "A",
+      "explicacao": "API significa Interface de Programação de Aplicações e permite a comunicação entre sistemas."
+    },
+    {
+      "id": 34,
+      "categoria": "tecnologia",
+      "pergunta": "Qual é a principal função do DNS na internet?",
+      "alternativas": {
+        "A": "Criptografar arquivos",
+        "B": "Traduzir nomes de domínio em endereços IP",
+        "C": "Aumentar a memória RAM",
+        "D": "Controlar a temperatura do processador"
+      },
+      "resposta_correta": "B",
+      "explicacao": "O DNS realiza a resolução de nomes de domínio para endereços IP."
+    },
+    {
+      "id": 35,
+      "categoria": "tecnologia",
+      "pergunta": "Qual comando SQL é utilizado para consultar dados em uma tabela?",
+      "alternativas": {
+        "A": "INSERT",
+        "B": "DELETE",
+        "C": "SELECT",
+        "D": "UPDATE"
+      },
+      "resposta_correta": "C",
+      "explicacao": "SELECT é utilizado para recuperar dados de uma ou mais tabelas."
+    },
+    {
+      "id": 36,
+      "categoria": "tecnologia",
+      "pergunta": "O que é computação em nuvem?",
+      "alternativas": {
+        "A": "Armazenar dados somente em CDs",
+        "B": "Utilizar recursos computacionais disponibilizados pela internet",
+        "C": "Programar sem utilizar computador",
+        "D": "Um tipo de linguagem de programação"
+      },
+      "resposta_correta": "B",
+      "explicacao": "Computação em nuvem oferece recursos como processamento, armazenamento e serviços pela internet."
+    }
+  ]
+}
