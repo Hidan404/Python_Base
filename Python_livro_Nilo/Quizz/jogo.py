@@ -7,6 +7,8 @@ class Jogo:
     def __init__(self, jogador):
         self.jogador = jogador
         self.acertos = 0
+        self.erros = 0
+        self.classificar = {"rapido": 10, "medio": 5, "lento": 2}
 
     def carregar_json(self) -> dict:
         carregar_arquivo = Path(__file__).parent / "perguntas.json"
@@ -20,6 +22,9 @@ class Jogo:
             json.dump(estrutura_padrao, arquivo_json, ensure_ascii=False, indent=4)
             
         return estrutura_padrao
+
+
+    
 
     def embaralhar_perguntas(self, dados: dict) -> list:
         perguntas_lista = dados.get("perguntas", [])
@@ -50,10 +55,10 @@ class Jogo:
                                 self.acertos += 1
                             else:
                                 print(f"Resposta incorreta! A resposta correta era: {pergunta['resposta_correta']}")
+                                self.erros += 1
                             break
                     else:
-                        print("Opção inválida. Por favor, escolha uma das alternativas fornecidas.")
-                    
+                        print("Opção inválida. Por favor, escolha uma das alternativas fornecidas.") 
                 except KeyboardInterrupt:
                     print("\nJogo interrompido pelo usuário.")
                     break
